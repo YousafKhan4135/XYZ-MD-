@@ -1,0 +1,19 @@
+{
+  "name": "xyz-gc-bot-private",
+  "version": "1.0.0",
+  "description": "XYZ GC BOT - Private - GC Only",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^7.0.0",
+    "axios": "^1.7.0",
+    "chalk": "^5.3.0",
+    "pino": "^9.0.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
